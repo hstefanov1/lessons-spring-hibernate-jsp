@@ -1,4 +1,7 @@
-# Intro Injection
+# Intro of Dependency Injection
+How is working a DI?
+Simple project developed in JAVA with a small console menu to add or subtract numbers.
 
-Intro of how is working a dependency injection
-
+## Requirmentes
+* JDK 8
+* Eclipse

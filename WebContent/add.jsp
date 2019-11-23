@@ -11,6 +11,8 @@
 		Integer result = (Integer) request.getAttribute("result");
 		if (result > 0) {
 			%>POSITIVE:<%
+		} else if (result == 0) {
+			%>NEUTRAL:<%
 		} else {
 			%>NEGATIVE:<%
 		}

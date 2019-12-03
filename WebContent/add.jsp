@@ -9,15 +9,16 @@
 <body>
 	<%
 		Integer result = (Integer) request.getAttribute("result");
+		String type;	
 		if (result > 0) {
-			%>POSITIVE:<%
+			type = "POSITIVE";
 		} else if (result == 0) {
-			%>NEUTRAL:<%
+			type = "NEUTRAL";
 		} else {
-			%>NEGATIVE:<%
+			type = "NEGATIVE";
 		}
 	%>
-	<span>&nbsp;${result}</span>
+	<span><%=type%>:&nbsp; ${result}</span>
 
 </body>
 </html>

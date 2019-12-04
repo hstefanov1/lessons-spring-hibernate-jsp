@@ -15,10 +15,10 @@
          <%@ page import="java.lang.Long"%>
          <%
             final Long cwo = (Long) request.getAttribute("carsWithoutOwners");
-            if(cwo == 0 || cwo > 1){
-            out.print("cars");
+            if (cwo == 0 || cwo > 1){
+            	out.print("cars");
             }else {
-            out.print("car");
+            	out.print("car");
             }
             
             %> available and
